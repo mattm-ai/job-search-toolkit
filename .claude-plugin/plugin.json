@@ -1,0 +1,12 @@
+{
+  "name": "job-search-kit",
+  "version": "2.1.0",
+  "description": "A free job search kit: guided setup, honest fit checks, ATS-safe tailored resumes, posting legitimacy checks, LinkedIn check, warm intro finder, interview prep and spoken practice, follow-through, offer stage and rejection post-mortems. A portable profile that learns as you go. No auto-apply, no scraping.",
+  "author": {
+    "name": "mattm-ai"
+  },
+  "homepage": "https://github.com/mattm-ai/job-search-toolkit",
+  "repository": "https://github.com/mattm-ai/job-search-toolkit",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": ["job search", "resume", "ATS", "interview prep", "career"]
+}

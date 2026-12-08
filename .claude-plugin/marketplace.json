@@ -1,0 +1,13 @@
+{
+  "name": "job-search-kit",
+  "owner": {
+    "name": "mattm-ai"
+  },
+  "plugins": [
+    {
+      "name": "job-search-kit",
+      "source": "./",
+      "description": "A free job search kit: guided setup, honest fit checks, ATS-safe resumes, posting checks, interview prep, follow-through, offer stage and rejection post-mortems."
+    }
+  ]
+}
