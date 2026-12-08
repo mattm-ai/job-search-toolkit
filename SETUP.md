@@ -1,5 +1,5 @@
 ```
-FIELD MANUAL 26-02 .......... SETUP
+FIELD MANUAL 26-02 .......... HIRE POWER: SETUP
 ```
 
 # Setup

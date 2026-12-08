@@ -1,5 +1,6 @@
 ```
-FIELD MANUAL 26-02 ............................ JOB SEARCH KIT
+FIELD MANUAL 26-02 ............................ HIRE POWER
+ISSUED BY ..................................... SGT. HIRAM P. POWER
 DISTRIBUTION .................................. FREE. NOT FOR RESALE.
 WORKS IN ...................................... CLAUDE, CHATGPT, GEMINI, ANY AI
 NO AI? ........................................ TEMPLATES WORK ON PAPER
