@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free job search kit from a real 2026 job search, built around what you can control. Works in Claude, ChatGPT, Gemini or any AI, and on paper.">
+<meta property="og:title" content="Hire Power: some of the jobs I applied to were never real">
+<meta property="og:description" content="A free job search kit from a real 2026 job search, built around what you can control. Works in Claude, ChatGPT, Gemini or any AI, and on paper.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mattm-ai.github.io/job-search-toolkit/">
+<title>Hire Power</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, but a working page: a field manual someone hands you
+   IDEA a printed army-style field manual for the job search: typed slips, stamps, numbered sections
+   PICTURE the typed fit-check slip stamped PASS, large on the red cover band
+   COLOUR signal red ground, ink black, plain white paper; one fixed palette in both themes
+   TYPE Anton display + Courier Prime text, Special Elite on slips and stamps
+   LAYOUT laptop: title left, slip right on red; phone: title, slip, then downloads */
+:root{color-scheme:light;--red:#D21F1F;--ink:#141414;--paper:#F4F4F2;--white:#fff;--rule:#141414;--mute:#4a4a4a}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Courier Prime","Courier New",monospace;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.red{background:var(--red);color:var(--white);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px)}
+.black{background:var(--ink);color:var(--white)}
+.mast{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700;font-size:clamp(15px,1.6vw,20px);border-bottom:4px solid currentColor;padding-bottom:10px;box-shadow:0 6px 0 -4px currentColor}
+.dist{font-size:14px;margin:18px 0 0}
+.cover{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(20px,3vw,40px)}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;letter-spacing:.005em;margin:0}
+h1{font-size:clamp(54px,8.4vw,118px)}
+h2{font-size:clamp(38px,5.4vw,72px)}
+.sub{font-weight:700;font-size:clamp(18px,2vw,24px);margin:22px 0 0;max-width:30em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{font:700 17px/1 "Courier Prime",monospace;padding:15px 18px;border:3px solid currentColor;background:transparent;color:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.solid{background:var(--white);color:var(--red);border-color:var(--white)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 currentColor}
+.btn:focus-visible{outline:3px dashed currentColor;outline-offset:4px}
+.slip{position:relative;background:var(--white);color:var(--ink);font-family:"Special Elite","Courier Prime",monospace;padding:24px 26px 30px;box-shadow:12px 12px 0 rgba(0,0,0,.28);transform:rotate(-2.5deg)}
+.slip h3{font:400 clamp(20px,2vw,26px)/1.2 "Special Elite",monospace;margin:0 0 14px;padding-bottom:12px;border-bottom:2px dashed var(--ink)}
+.row{display:flex;gap:8px;align-items:baseline;font-size:clamp(17px,1.7vw,21px);margin:8px 0}
+.row .dots{flex:1;border-bottom:3px dotted var(--ink);transform:translateY(-5px)}
+.row b{font-weight:400;white-space:nowrap}
+.stamp{position:absolute;font:400 clamp(44px,5vw,70px)/1 Anton,sans-serif;color:var(--red);border:6px solid var(--red);outline:2px solid var(--red);outline-offset:-14px;padding:12px 22px;transform:rotate(12deg);right:-6px;bottom:-24px;opacity:.92;background:transparent;-webkit-mask-image:radial-gradient(circle at 30% 40%,#000 55%,rgba(0,0,0,.75) 56%,#000 60%);mask-image:radial-gradient(circle at 30% 40%,#000 55%,rgba(0,0,0,.75) 56%,#000 60%)}
+.free{display:inline-block;margin-top:34px;font:700 18px/1.3 "Courier Prime",monospace;border:4px solid currentColor;outline:2px solid currentColor;outline-offset:-10px;padding:12px 20px;transform:rotate(-4deg)}
+.sec{font-weight:700;font-size:15px;margin:0 0 10px}
+.lede{max-width:44em;margin:14px 0 0}
+.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:30px}
+.kit{background:var(--white);border:2px solid var(--ink);padding:22px 22px 24px;display:flex;flex-direction:column;gap:12px}
+.kit h3{font:400 30px/1.05 Anton,sans-serif;text-transform:uppercase;margin:0}
+.kit ol{margin:0;padding-left:22px}
+.kit li{margin:4px 0}
+.kit .btn{align-self:flex-start;margin-top:auto;background:var(--red);color:var(--white);border-color:var(--red)}
+.kit .alt{font-size:15px}
+.kit .alt button{font:inherit;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:0}
+.msg{font-size:15px;min-height:1.4em;margin:14px 0 0}
+a{color:inherit}
+.toc{margin-top:26px;border-top:2px solid var(--red)}
+.toc div{display:grid;grid-template-columns:3em minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:12px 0;border-bottom:1px dashed #555;align-items:baseline}
+.toc .n{color:var(--red);font-weight:700}
+.toc .s{font-weight:700}
+.toc .g{color:#cfcfcf}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:26px}
+.orders{margin:0;padding-left:28px}
+.orders li{margin:0 0 12px}
+.orders b{font-weight:700}
+.learn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.learn .slip{transform:rotate(1.5deg)}
+.learn .slip .row{font-size:18px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:4px solid currentColor;padding-top:16px;font-size:15px}
+.foot strong{font-size:17px}
+@media(max-width:860px){.cover,.learn,.two{grid-template-columns:minmax(0,1fr)}.slip{max-width:520px}.stamp{right:4px}}
+@media(max-width:600px){.toc div{grid-template-columns:2.4em minmax(0,1fr)}.toc .g{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+
+<header class="band red">
+  <div class="wrap">
+    <div class="mast"><span>FIELD MANUAL 26-02</span><span>HIRE POWER</span></div>
+    <p class="dist">DISTRIBUTION: ANYONE LOOKING FOR WORK. ISSUED BY SGT. HIRAM P. POWER.</p>
+    <div class="cover">
+      <div>
+        <h1>Some of the jobs I applied to were never real.</h1>
+        <p class="sub">A free kit from a real 2026 job search, built around what you can control. Works in Claude, ChatGPT, Gemini or any AI.</p>
+        <div class="cta">
+          <a class="btn solid" href="#get">Get the kit</a>
+          <a class="btn" href="https://github.com/mattm-ai/job-search-toolkit">View on GitHub</a>
+        </div>
+      </div>
+      <div>
+        <div class="slip" aria-label="Sample fit check">
+          <h3>FIT CHECK, SAMPLE</h3>
+          <div class="row"><span>Must-haves met</span><span class="dots"></span><b>2 of 5</b></div>
+          <div class="row"><span>Deal-breakers</span><span class="dots"></span><b>1</b></div>
+          <div class="row"><span>Verdict</span><span class="dots"></span><b>Skip it</b></div>
+          <div class="row"><span>Save your evening.</span></div>
+          <div class="stamp" aria-hidden="true">PASS</div>
+        </div>
+        <div class="free">FREE.<br>NOT FOR RESALE.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="get">
+  <div class="wrap">
+    <p class="sec">SECTION 01. ISSUE YOURSELF A KIT</p>
+    <h2>Pick the AI you already use.</h2>
+    <p class="lede">Ten minutes to set up. Then say "Set me up" and attach every old resume you can find. It interviews you, then builds a profile it uses from then on.</p>
+    <div class="kits">
+      <div class="kit">
+        <h3>Claude</h3>
+        <ol>
+          <li>Settings, Capabilities: turn on code execution and file creation.</li>
+          <li>Download the plugin and add it where your Claude app offers plugins (Cowork does).</li>
+          <li>Make a "Job search" project, start a chat and say "Set me up."</li>
+        </ol>
+        <button class="btn" data-file="job-search-kit-plugin.zip">Download plugin (.zip)</button>
+        <p class="alt">No plugins in your app? Each skill is a separate upload on GitHub. Claude Code: <code>/plugin marketplace add mattm-ai/job-search-toolkit</code></p>
+      </div>
+      <div class="kit">
+        <h3>ChatGPT or Gemini</h3>
+        <ol>
+          <li>Download the pack and unzip it.</li>
+          <li>Make a ChatGPT Project or Gemini Gem. Paste INSTRUCTIONS.md into its instructions.</li>
+          <li>Upload the three files in the knowledge folder. Say "Set me up."</li>
+        </ol>
+        <button class="btn" data-file="job-search-kit-any-ai.zip">Download pack (.zip)</button>
+        <p class="alt">Any other AI: <button data-file="job-search-kit-all-in-one.md">download one file</button> and paste it as your first message.</p>
+      </div>
+      <div class="kit">
+        <h3>No AI</h3>
+        <ol>
+          <li>Download the templates.</li>
+          <li>Fill in the profile by hand. It's the same one the AI builds.</li>
+          <li>Track every application in the spreadsheet.</li>
+        </ol>
+        <button class="btn" data-file="job-search-kit-templates.zip">Download templates (.zip)</button>
+        <p class="alt">Coming soon: a printable workbook and tracker.</p>
+      </div>
+    </div>
+    <p class="msg" id="msg" role="status"></p>
+  </div>
+</section>
+
+<section class="band black">
+  <div class="wrap">
+    <p class="sec">SECTION 02. CONTENTS</p>
+    <h2>A job search kit I'd hand a friend.</h2>
+    <div class="toc" id="toc"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="sec">SECTION 03. STANDING ORDERS</p>
+    <h2>What it will and won't do.</h2>
+    <div class="two">
+      <ol class="orders">
+        <li><b>Honest over enthusiastic.</b> The fit check will tell you to pass. A pass is a real answer.</li>
+        <li><b>Never fabricate.</b> Every resume line comes from your own experience or is confirmed with you.</li>
+        <li><b>Sound like a person.</b> Every draft is scrubbed for AI tells. Specifics are how you stand out.</li>
+        <li><b>No tricks.</b> No hidden text, no keyword stuffing. Employers catch both.</li>
+      </ol>
+      <ol class="orders" start="5">
+        <li><b>No auto-apply, no scraping.</b> You read every posting and you press submit.</li>
+        <li><b>No live help in interviews.</b> All the help comes before and after.</li>
+        <li><b>Your data stays yours.</b> Your profile and log are files you keep.</li>
+        <li><b>You send everything.</b> It drafts. You decide.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band red">
+  <div class="wrap learn">
+    <div>
+      <p class="sec">SECTION 04. IT LEARNS YOU</p>
+      <h2>One profile. Any AI.</h2>
+      <p class="lede">Your profile is a file, not a hidden memory setting. The same file works in Claude, ChatGPT and Gemini, so you can switch tools and lose nothing. After a session teaches it something, the kit offers to add one dated line to what it has learned. Only on your yes.</p>
+    </div>
+    <div class="slip" aria-label="Sample of what the kit has learned">
+      <h3>WHAT THE KIT HAS LEARNED, SAMPLE</h3>
+      <div class="row"><span>Lead with team size. Recruiters answer.</span></div>
+      <div class="row"><span>Never "spearheaded."</span></div>
+      <div class="row"><span>Retail media story lands. Use it early.</span></div>
+      <div class="row"><span>Stop lane: roles with a sales quota.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="sec">SECTION 05. FIELD NOTES</p>
+    <h2>What a real search taught.</h2>
+    <div class="two">
+      <ol class="orders">
+        <li><b>Some postings are already dead or were never real.</b> Job boards re-date old ones. Check the employer's own site and apply early.</li>
+        <li><b>Most rejections are form letters.</b> You usually won't learn whether software or a person said no, so spend your effort where you have control.</li>
+        <li><b>From the research:</b> knockout questions are the clearest auto-reject. Answer them carefully.</li>
+      </ol>
+      <ol class="orders" start="4">
+        <li><b>Know your lanes.</b> No's cluster around certain kinds of roles. Keep a stop list.</li>
+        <li><b>Log everything,</b> including quick applies from your phone.</li>
+        <li><b>The later the round, the less the resume matters.</b> Practice out loud.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer class="band black">
+  <div class="wrap foot">
+    <div><strong>HIRE POWER. FIELD TESTED. FREE. NOT FOR RESALE.</strong><br>Issued by Sgt. Hiram P. Power.<br>Licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Share it and adapt it. Don't sell it.</div>
+    <div>Source: <a href="https://github.com/mattm-ai/job-search-toolkit">github.com/mattm-ai/job-search-toolkit</a><br>Not legal, financial or career advice. Read everything before you send it.</div>
+  </div>
+</footer>
+
+<script>
+{
+  const toc = [
+    ['Set me up', 'A profile built from every old resume you have.'],
+    ['Is this posting real?', 'Checked on the employer\'s own site before you bother.'],
+    ['Am I a fit?', 'An honest yes, or skip it.'],
+    ['Tailor my resume', 'In your words, and it reads clean.'],
+    ['Check my LinkedIn', 'Matched to the roles you want and to your resume.'],
+    ['Who do I know there?', 'Warm intros from your own connections export.'],
+    ['Mock interview, out loud', 'In voice mode, then a scorecard.'],
+    ["What's due?", 'Follow-ups and referral asks, drafted for you.'],
+    ['I got an offer', 'Pay research and scripts.'],
+    ['Why was I rejected?', 'The likely reason, honestly.']
+  ];
+  const box = document.getElementById('toc');
+  box.innerHTML = toc.map((r, i) => `<div><span class="n">${String(i + 1).padStart(2, '0')}</span><span class="s">"${r[0]}"</span><span class="g">${r[1]}</span></div>`).join('');
+  const msg = document.getElementById('msg');
+  document.querySelectorAll('[data-file]').forEach(b => b.addEventListener('click', () => {
+    const name = b.dataset.file;
+    const a = document.createElement('a');
+    a.href = 'downloads/' + name;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    if (msg) msg.textContent = 'Downloading ' + name + '. Next: follow the steps above.';
+  }));
+}
+</script>
+
+</body>
+</html>

@@ -93,3 +93,8 @@ INS=$(wc -c < any-ai/INSTRUCTIONS.md)
 echo "INSTRUCTIONS.md: $INS characters (custom GPT limit is 8000)"
 [ "$INS" -le 8000 ] || echo "WARNING: INSTRUCTIONS.md is over 8000 characters"
 ls -l dist dist/skills
+
+# 4. Web page downloads (GitHub Pages serves docs/)
+mkdir -p docs/downloads
+cp dist/job-search-kit-plugin.zip dist/job-search-kit-any-ai.zip dist/job-search-kit-templates.zip docs/downloads/
+cp any-ai/ALL-IN-ONE.md docs/downloads/job-search-kit-all-in-one.md
