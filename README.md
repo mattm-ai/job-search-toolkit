@@ -5,11 +5,13 @@ WORKS IN ...................................... CLAUDE, CHATGPT, GEMINI, ANY AI
 NO AI? ........................................ TEMPLATES WORK ON PAPER
 ```
 
-# The ATS probably didn't reject you.
+# Some of the jobs I applied to were never real.
 
-People did. Most applications never reach one, and the ones that do get a few
-seconds. This kit is how you get in front of the right people with a resume
-that sounds like you, for jobs that are real.
+Others were already filled, re-dated on a job board, or quietly closed. Most
+of my rejections were form letters, so I never learned whether software or a
+person said no. This kit is built around what you can control: checking that
+a job is real, an honest fit check before you spend an evening on it, a resume
+that still sounds like you, and practice out loud.
 
 It works inside the AI tool you already use, it was field tested in a real
 senior-level search in 2026, and it gets better the more it knows about you.
@@ -57,19 +59,19 @@ senior-level search in 2026, and it gets better the more it knows about you.
 
 What a real search taught, built into the kit.
 
-1. **The applicant system mostly doesn't reject you.** AI grades and sorts,
-   people reject, and volume buries most applications. Knockout questions
-   are the real auto-reject. See `shared/ats-2026.md`.
-2. **Warm beats cold.** Introductions got far more replies than cold
-   applications. The kit looks for a way in before every application.
-3. **Postings go stale in days,** and job boards re-date old ones. Verify on
-   the employer's site and apply early.
-4. **Stepping down a level to get in the door mostly didn't work.**
-5. **Know your lanes.** Roles that bundled several disciplines kept going to
+1. **Some postings are already dead or were never real.** Job boards re-date
+   old ones. Check the employer's own site and apply early.
+2. **Most rejections are form letters.** You usually won't learn whether
+   software or a person said no, so spend your effort where you have control.
+   The research on applicant systems is in `shared/ats-2026.md`. Its clearest
+   finding: knockout questions are the real auto-reject, so answer them
+   carefully.
+3. **Stepping down a level to get in the door mostly didn't work.**
+4. **Know your lanes.** Roles that bundled several disciplines kept going to
    people who'd run all of them. Keep a stop list.
-6. **Log everything,** including quick applies from your phone. A partial log
+5. **Log everything,** including quick applies from your phone. A partial log
    makes the patterns report lie.
-7. **The later you get in a process, the less the resume matters.** Practice
+6. **The later you get in a process, the less the resume matters.** Practice
    out loud.
 
 ---
