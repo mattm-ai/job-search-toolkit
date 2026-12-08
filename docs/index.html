@@ -245,10 +245,12 @@ a{color:inherit}
     document.body.appendChild(a);
     a.click();
     a.remove();
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'download-' + name, title: 'Download ' + name, event: true });
     if (msg) msg.textContent = 'Downloading ' + name + '. Next: follow the steps above.';
   }));
 }
 </script>
 
+<script data-goatcounter="https://hirepower.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
