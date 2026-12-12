@@ -1,5 +1,5 @@
 ```
-FIELD MANUAL 26-02 .......... HIRE POWER: SETUP
+FIELD MANUAL 26-02 .......... HIRE JINKS: SETUP
 ```
 
 # Setup
@@ -62,38 +62,50 @@ Keep `background.md` and `application_log.md` in a folder such as
 
 ## 03. ChatGPT
 
-Two options. A Project is private to you; a custom GPT can be shared.
+Custom GPTs stop running in December 2026, so the kit now lives in a ChatGPT
+Project. Setup is easiest on a computer. After that it works in the phone app.
 
-**Project**
+1. Download the four ChatGPT files: `instructions.md`, `skills.md`,
+   `references.md` and `templates.md`. Nothing to unzip.
+2. In ChatGPT, make a new Project called "Job search."
+3. Open the project's settings and paste everything in `instructions.md`
+   into its instructions.
+4. Add `skills.md`, `references.md` and `templates.md` to the project's files.
+5. Start a chat in the project, attach every old resume you have, and say
+   "Set me up" (any language works).
+6. When it gives you `background.md` and `application_log.md`, add them to the
+   project's files too. ChatGPT can't edit them in place, so when it hands you
+   a new copy, remove the old file from the project and add the new one.
 
-1. Make a new Project called "Job search."
-2. Open its instructions and paste all of `any-ai/INSTRUCTIONS.md`.
-3. Add the three files in `any-ai/knowledge/` to the project's files.
-4. Start a chat in the project and say "Set me up."
-5. When it gives you `background.md` and `application_log.md`, add them to the
-   project's files too. ChatGPT can't edit them in place, so swap in the
-   fresh copy whenever the log changes.
-
-**Custom GPT**
-
-1. Create a GPT. On the Configure tab, paste `any-ai/INSTRUCTIONS.md` into
-   Instructions (it fits under the 8,000-character limit).
-2. Upload the three files in `any-ai/knowledge/` under Knowledge.
-3. Turn on web search and code interpreter (it uses them to research
-   companies and make files).
-4. Keep it private, or share the link with friends. Don't put your own
-   profile in a GPT you share; each person uploads their own.
+No Projects or file uploads on your plan? Use the one-file route in section 05.
 
 ---
 
 ## 04. Gemini
 
-1. Open the Gem manager and make a new Gem called "Job search."
-2. Paste `any-ai/INSTRUCTIONS.md` into its instructions.
-3. Add the three files in `any-ai/knowledge/` as knowledge.
-4. Start a chat with the Gem and say "Set me up." Keep your own
-   `background.md` and `application_log.md` handy and attach them each
-   session, or add them to the Gem's knowledge.
+Gems close on December 17, 2026, and Gemini skills replace them. The kit
+comes as a ready-made Gemini skill: one file, nothing to unzip.
+
+1. On a computer, download `hire-jinks-gemini-skill.zip`. Uploading works
+   on gemini.google.com and the Gemini app for Mac. Once it's added, it works
+   on your phone too.
+2. At gemini.google.com, open the sidebar, click **Customize**, then
+   **Skills**. No Customize? Click **More** first.
+3. Click **Create**, then **Upload**. Pick the .zip and click **Open**. If
+   your computer unzipped it for you, pick the folder instead.
+4. If it offers to add files, skip that. The kit's files are already inside.
+   Review the skill and click **Create**.
+5. Start a new chat, type `/hire-jinks`, attach every old resume you have,
+   and say "Set me up" (any language works).
+6. Keep your `background.md` and `application_log.md`, and attach them at the
+   start of each new chat.
+
+No computer? Borrow one for five minutes. Once the skill is added, it works
+on your phone. Or use the one-file route in section 05.
+
+Made a Gem from an older version of the kit? Google turns Gems into skills on
+its own. To get the newest kit, first download your `background.md` and
+`application_log.md` from it, then delete it and upload this one.
 
 Gemini Live is good for spoken interview practice (say "mock interview,
 out loud").
@@ -152,7 +164,7 @@ Other things to say:
 ## 08. Troubleshooting
 
 - **It ignores the kit.** Check the skills are on, or the instructions are
-  pasted, and that you're in the project or Gem.
+  pasted, and that you're in the project. In Gemini, type `/hire-jinks` first.
 - **It keeps asking for my background.** `background.md` isn't attached or
   is still the blank template. Say "set me up."
 - **The output sounds like AI.** Say "audit this against the AI tells list."

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A free job search kit from a real 2026 job search, built around what you can control. Works in Claude, ChatGPT, Gemini or any AI, and on paper.">
-<meta property="og:title" content="Hire Power: some of the jobs I applied to were never real">
+<meta property="og:title" content="Hire Jinks: some of the jobs I applied to were never real">
 <meta property="og:description" content="A free job search kit from a real 2026 job search, built around what you can control. Works in Claude, ChatGPT, Gemini or any AI, and on paper.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mattm-ai.github.io/job-search-toolkit/">
-<title>Hire Power</title>
+<title>Hire Jinks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
 <style>
@@ -56,6 +56,8 @@ h2{font-size:clamp(38px,5.4vw,72px)}
 .kit .alt{font-size:15px}
 .kit .alt button{font:inherit;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:0}
 .msg{font-size:15px;min-height:1.4em;margin:14px 0 0}
+.more{font-size:15px;margin:18px 0 0}
+.more button,.copy{font:inherit;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:0}
 a{color:inherit}
 .toc{margin-top:26px;border-top:2px solid var(--red)}
 .toc div{display:grid;grid-template-columns:3em minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:12px 0;border-bottom:1px dashed #555;align-items:baseline}
@@ -81,12 +83,12 @@ a{color:inherit}
 
 <header class="band red">
   <div class="wrap">
-    <div class="mast"><span>FIELD MANUAL 26-02</span><span>HIRE POWER</span></div>
-    <p class="dist">DISTRIBUTION: ANYONE LOOKING FOR WORK. ISSUED BY SGT. HIRAM P. POWER.</p>
+    <div class="mast"><span>FIELD MANUAL 26-02</span><span>HIRE JINKS</span></div>
+    <p class="dist">DISTRIBUTION: ANYONE LOOKING FOR WORK. ISSUED BY SGT. HIRAM "HI" JINKS.</p>
     <div class="cover">
       <div>
         <h1>Some of the jobs I applied to were never real.</h1>
-        <p class="sub">A free kit from a real 2026 job search, built around what you can control. Works in Claude, ChatGPT, Gemini or any AI.</p>
+        <p class="sub"><b>Hire Jinks: a little mischief for a rigged hiring game.</b> A free kit from a real 2026 job search, built around what you can control. Works in Claude, ChatGPT, Gemini or any AI.</p>
         <div class="cta">
           <a class="btn solid" href="#get">Get the kit</a>
           <a class="btn" href="https://github.com/mattm-ai/job-search-toolkit">View on GitHub</a>
@@ -124,14 +126,24 @@ a{color:inherit}
         <p class="alt">No plugins in your app? Each skill is a separate upload on GitHub. Claude Code: <code>/plugin marketplace add mattm-ai/job-search-toolkit</code></p>
       </div>
       <div class="kit">
-        <h3>ChatGPT or Gemini</h3>
+        <h3>ChatGPT</h3>
         <ol>
-          <li>Download the pack and unzip it.</li>
-          <li>Make a ChatGPT Project or Gemini Gem. Paste INSTRUCTIONS.md into its instructions.</li>
-          <li>Upload the three files in the knowledge folder. Say "Set me up."</li>
+          <li>Make a Project called "Job search."</li>
+          <li>Paste the instructions into the project's instructions. <button class="copy" data-copy="chatgpt/instructions.md">Copy instructions</button></li>
+          <li>Add the three files below to the project. Say "Set me up."</li>
         </ol>
-        <button class="btn" data-file="job-search-kit-any-ai.zip">Download pack (.zip)</button>
-        <p class="alt">Any other AI: <button data-file="job-search-kit-all-in-one.md">download one file</button> and paste it as your first message.</p>
+        <button class="btn" data-file="chatgpt/instructions.md">Download instructions.md</button>
+        <p class="alt">Project files: <button data-file="chatgpt/skills.md">skills.md</button>, <button data-file="chatgpt/references.md">references.md</button>, <button data-file="chatgpt/templates.md">templates.md</button></p>
+      </div>
+      <div class="kit">
+        <h3>Gemini</h3>
+        <ol>
+          <li>On a computer, download the skill. Once added, it works on your phone.</li>
+          <li>In Gemini: Customize, Skills, Create, Upload. Pick the file.</li>
+          <li>Start a chat, type /hire-jinks and say "Set me up."</li>
+        </ol>
+        <button class="btn" data-file="hire-jinks-gemini-skill.zip">Download Gemini skill (.zip)</button>
+        <p class="alt">Made a Gem from the old kit? Save your profile files from it first, then swap in this skill. Gems close December 17.</p>
       </div>
       <div class="kit">
         <h3>No AI</h3>
@@ -144,6 +156,8 @@ a{color:inherit}
         <p class="alt">Coming soon: a printable workbook and tracker.</p>
       </div>
     </div>
+    <p class="more">No Projects on your ChatGPT plan, no computer, or another AI? <button data-file="job-search-kit-all-in-one.md">Download one file</button> and attach it at the start of a chat. Full steps are in <a href="https://github.com/mattm-ai/job-search-toolkit/blob/main/SETUP.md">SETUP.md</a>.</p>
+    <p class="more">Tried it? Tell me what worked and what didn't: <a href="https://github.com/mattm-ai/job-search-toolkit/issues/new/choose">leave feedback on GitHub</a> (a free GitHub account is needed).</p>
     <p class="msg" id="msg" role="status"></p>
   </div>
 </section>
@@ -215,7 +229,7 @@ a{color:inherit}
 
 <footer class="band black">
   <div class="wrap foot">
-    <div><strong>HIRE POWER. FIELD TESTED. FREE. NOT FOR RESALE.</strong><br>Issued by Sgt. Hiram P. Power.<br>Licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Share it and adapt it. Don't sell it.</div>
+    <div><strong>HIRE JINKS. FIELD TESTED. FREE. NOT FOR RESALE.</strong><br>Issued by Sgt. Hiram "Hi" Jinks.<br>Licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Share it and adapt it. Don't sell it.</div>
     <div>Source: <a href="https://github.com/mattm-ai/job-search-toolkit">github.com/mattm-ai/job-search-toolkit</a><br>Not legal, financial or career advice. Read everything before you send it.</div>
   </div>
 </footer>
@@ -241,13 +255,23 @@ a{color:inherit}
     const name = b.dataset.file;
     const a = document.createElement('a');
     a.href = 'downloads/' + name;
-    a.download = name;
+    a.download = name.split('/').pop();
     document.body.appendChild(a);
     a.click();
     a.remove();
     if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'download-' + name, title: 'Download ' + name, event: true });
-    if (msg) msg.textContent = 'Downloading ' + name + '. Next: follow the steps above.';
+    if (msg) msg.textContent = 'Downloading ' + name.split('/').pop() + '. Next: follow the steps above.';
   }));
+  document.querySelectorAll('[data-copy]').forEach(b => {
+    let text = '';
+    fetch('downloads/' + b.dataset.copy).then(r => r.ok ? r.text() : '').then(x => { text = x; }).catch(() => {});
+    b.addEventListener('click', () => {
+      const done = ok => { if (msg) msg.textContent = ok ? 'Copied. Paste it into the project\'s instructions.' : 'Couldn\'t copy. Use the download button instead.'; };
+      if (!text || !navigator.clipboard) { done(false); return; }
+      navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'copy-' + b.dataset.copy, title: 'Copy ' + b.dataset.copy, event: true });
+    });
+  });
 }
 </script>
 

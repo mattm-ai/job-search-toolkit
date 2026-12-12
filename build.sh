@@ -29,6 +29,7 @@ strip_frontmatter() { awk 'BEGIN{f=0} NR==1 && $0=="---"{f=1; next} f==1 && $0==
   echo
   echo "The playbooks. Each starts with a line \"# Skill: <name>\"."
   echo "When a playbook says references/<file>, read that section of references.md."
+  echo "Templates (background-template.md, application_log_template.md) are in templates.md."
   for s in $SKILLS; do
     echo
     echo "---"
@@ -90,7 +91,7 @@ zip -qr dist/job-search-kit-any-ai.zip any-ai templates LICENSE README.md SETUP.
 zip -qj dist/job-search-kit-templates.zip templates/background.md templates/application_log.md templates/application_tracker.csv LICENSE
 
 INS=$(wc -c < any-ai/INSTRUCTIONS.md)
-echo "INSTRUCTIONS.md: $INS characters (custom GPT limit is 8000)"
+echo "INSTRUCTIONS.md: $INS characters (keep it under 8000 for ChatGPT project instructions)"
 [ "$INS" -le 8000 ] || echo "WARNING: INSTRUCTIONS.md is over 8000 characters"
 ls -l dist dist/skills
 
@@ -98,3 +99,16 @@ ls -l dist dist/skills
 mkdir -p docs/downloads
 cp dist/job-search-kit-plugin.zip dist/job-search-kit-any-ai.zip dist/job-search-kit-templates.zip docs/downloads/
 cp any-ai/ALL-IN-ONE.md docs/downloads/job-search-kit-all-in-one.md
+
+# 5. Gemini skill (one .zip, SKILL.md at its top level) and ChatGPT project files
+SLUG="hire-jinks"
+G="dist/gemini/$SLUG"
+mkdir -p "$G/references"
+{ cat any-ai/skill-frontmatter.md; cat any-ai/INSTRUCTIONS.md; } > "$G/SKILL.md"
+cp "$K"/skills.md "$K"/references.md "$K"/templates.md "$G/references/"
+cp LICENSE "$G/references/LICENSE.md"
+(cd "$G" && zip -qrX "$ROOT/dist/$SLUG-gemini-skill.zip" SKILL.md references -x '.*' -x '*/.*')
+cp "dist/$SLUG-gemini-skill.zip" docs/downloads/
+mkdir -p docs/downloads/chatgpt
+cp any-ai/INSTRUCTIONS.md docs/downloads/chatgpt/instructions.md
+cp "$K"/skills.md "$K"/references.md "$K"/templates.md docs/downloads/chatgpt/

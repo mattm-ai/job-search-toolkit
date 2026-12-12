@@ -1,10 +1,14 @@
 ```
-FIELD MANUAL 26-02 ............................ HIRE POWER
-ISSUED BY ..................................... SGT. HIRAM P. POWER
+FIELD MANUAL 26-02 ............................ HIRE JINKS
+ISSUED BY ..................................... SGT. HIRAM "HI" JINKS
 DISTRIBUTION .................................. FREE. NOT FOR RESALE.
 WORKS IN ...................................... CLAUDE, CHATGPT, GEMINI, ANY AI
 NO AI? ........................................ TEMPLATES WORK ON PAPER
 ```
+
+*Hire Jinks: a little mischief for a rigged hiring game.*
+
+Easiest way in: the web page at https://mattm-ai.github.io/job-search-toolkit/
 
 # Some of the jobs I applied to were never real.
 
@@ -101,10 +105,12 @@ Full steps are in [SETUP.md](SETUP.md).
 |---|---|---|
 | Claude (web, desktop, Cowork) | Upload the plugin ZIP, or the skill ZIPs, then say "Set me up." | 10 minutes |
 | Claude Code | Add this repo as a plugin marketplace, or copy `skills/` into `~/.claude/skills/`. | 2 minutes |
-| ChatGPT | Make a Project or a custom GPT: paste `any-ai/INSTRUCTIONS.md`, upload the files in `any-ai/knowledge/`. | 10 minutes |
-| Gemini | Make a Gem the same way. | 10 minutes |
+| ChatGPT | Make a Project: paste `docs/downloads/chatgpt/instructions.md` into its instructions, add the other three files in `docs/downloads/chatgpt/`. | 10 minutes |
+| Gemini | Upload `docs/downloads/hire-jinks-gemini-skill.zip` as a skill: Customize, Skills, Create, Upload. | 5 minutes |
 | Any other AI, or a local model | Paste `any-ai/ALL-IN-ONE.md` at the start of a chat. | 2 minutes |
 | No AI | Fill in `templates/background.md` by hand and track in `application_tracker.csv`. A printable workbook is coming soon. | An evening |
+
+Feedback, bugs or ideas: [open an issue](https://github.com/mattm-ai/job-search-toolkit/issues/new/choose).
 
 Optional: `routines/ROUTINES.md` has prompts for scheduled check-ins, for AI
 apps that can run tasks on a schedule.
@@ -119,6 +125,7 @@ skills/             One folder per skill (SKILL.md plus references/)
 shared/             Reference files every skill uses (edit these, then run build.sh)
 templates/          Profile, application log, and a spreadsheet tracker
 any-ai/             The paste-in pack for ChatGPT, Gemini and anything else
+docs/               The web page; docs/downloads/ holds the Gemini skill and ChatGPT files
 routines/           Optional scheduled prompts
 build.sh            Rebuilds references, the paste-in pack and the ZIPs in dist/
 ```

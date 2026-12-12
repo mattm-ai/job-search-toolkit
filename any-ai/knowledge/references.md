@@ -260,7 +260,8 @@ and what lets the kit get better the more you use it.
 
 | Where you use it | Where the profile goes |
 |---|---|
-| Claude project, ChatGPT project, Gemini Gem | Add `background.md` and `application_log.md` to the project's files |
+| Claude project or ChatGPT project | Add `background.md` and `application_log.md` to the project's files |
+| Gemini (as a skill) | Attach both files at the start of each chat |
 | Claude Code or Cowork | Keep both in the folder you work from |
 | Any other AI chat | Attach both files at the start of each chat |
 | A tool with only a small memory box | Paste the profile's Pocket Version into it |
