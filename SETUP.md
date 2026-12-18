@@ -23,8 +23,9 @@ The ready-made files are in `dist/` (or the latest Release on GitHub):
 1. **Turn on file creation:** Settings, Capabilities, then turn on code
    execution and file creation. Skills need it to make files.
 2. **Install the kit, one of two ways:**
-   - **Plugin (one file):** where your Claude app offers plugins (Cowork
-     does), add a plugin by uploading `job-search-kit-plugin.zip`.
+   - **Plugin (one step):** Customize, Plugins, then Add, Add marketplace.
+     Enter `mattm-ai/job-search-toolkit` and add the job-search-kit plugin.
+     Or pick Add, Upload plugin and upload `job-search-kit-plugin.zip`.
    - **Skills (one file each):** Customize, Skills, then upload each ZIP from
      `dist/skills/`. Don't unzip or rename them. Make sure each one is on.
      Install them all; they work together.

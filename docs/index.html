@@ -14,7 +14,7 @@
 <style>
 /* VOICE occasion, but a working page: a field manual someone hands you
    IDEA a printed army-style field manual for the job search: typed slips, stamps, numbered sections
-   PICTURE the typed fit-check slip stamped PASS, large on the red cover band
+   PICTURE the typed fit-check slip stamped SKIP, large on the red cover band
    COLOUR signal red ground, ink black, plain white paper; one fixed palette in both themes
    TYPE Anton display + Courier Prime text, Special Elite on slips and stamps
    LAYOUT laptop: title left, slip right on red; phone: title, slip, then downloads */
@@ -101,7 +101,7 @@ a{color:inherit}
           <div class="row"><span>Deal-breakers</span><span class="dots"></span><b>1</b></div>
           <div class="row"><span>Verdict</span><span class="dots"></span><b>Skip it</b></div>
           <div class="row"><span>Save your evening.</span></div>
-          <div class="stamp" aria-hidden="true">PASS</div>
+          <div class="stamp" aria-hidden="true">SKIP</div>
         </div>
         <div class="free">FREE.<br>NOT FOR RESALE.</div>
       </div>
@@ -119,11 +119,11 @@ a{color:inherit}
         <h3>Claude</h3>
         <ol>
           <li>Settings, Capabilities: turn on code execution and file creation.</li>
-          <li>Download the plugin and add it where your Claude app offers plugins (Cowork does).</li>
+          <li>Customize, Plugins, then Add, Add marketplace. Enter <code>mattm-ai/job-search-toolkit</code> and add the job-search-kit plugin.</li>
           <li>Make a "Job search" project, start a chat and say "Set me up."</li>
         </ol>
         <button class="btn" data-file="job-search-kit-plugin.zip">Download plugin (.zip)</button>
-        <p class="alt">No plugins in your app? Each skill is a separate upload on GitHub. Claude Code: <code>/plugin marketplace add mattm-ai/job-search-toolkit</code></p>
+        <p class="alt">Prefer a file? Download the plugin and pick Add, Upload plugin instead. Claude Code: <code>/plugin marketplace add mattm-ai/job-search-toolkit</code></p>
       </div>
       <div class="kit">
         <h3>ChatGPT</h3>
@@ -253,14 +253,27 @@ a{color:inherit}
   const msg = document.getElementById('msg');
   document.querySelectorAll('[data-file]').forEach(b => b.addEventListener('click', () => {
     const name = b.dataset.file;
-    const a = document.createElement('a');
-    a.href = 'downloads/' + name;
-    a.download = name.split('/').pop();
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'download-' + name, title: 'Download ' + name, event: true });
-    if (msg) msg.textContent = 'Downloading ' + name.split('/').pop() + '. Next: follow the steps above.';
+    const file = name.split('/').pop();
+    const say = t => { if (msg) msg.textContent = t; };
+    b.disabled = true;
+    say('Getting ' + file + '...');
+    fetch('downloads/' + name)
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+      .then(blob => {
+        if (!blob.size) throw new Error('empty');
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = file;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'download-' + name, title: 'Download ' + name, event: true });
+        say('Downloaded ' + file + '. Next: follow the steps above.');
+      })
+      .catch(() => say('Couldn\'t download ' + file + '. Try again, or get it from the GitHub page linked at the bottom.'))
+      .finally(() => { b.disabled = false; });
   }));
   document.querySelectorAll('[data-copy]').forEach(b => {
     let text = '';
