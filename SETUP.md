@@ -1,5 +1,5 @@
 ```
-FIELD MANUAL 26-02 .......... HIRE JINKS: SETUP
+ISSUE 26-02 .......... THE JOB SEARCH FIELD GUIDE: SETUP
 ```
 
 # Setup
@@ -87,7 +87,7 @@ No Projects or file uploads on your plan? Use the one-file route in section 05.
 Gems close on December 17, 2026, and Gemini skills replace them. The kit
 comes as a ready-made Gemini skill: one file, nothing to unzip.
 
-1. On a computer, download `hire-jinks-gemini-skill.zip`. Uploading works
+1. On a computer, download `job-search-field-guide-gemini-skill.zip`. Uploading works
    on gemini.google.com and the Gemini app for Mac. Once it's added, it works
    on your phone too.
 2. At gemini.google.com, open the sidebar, click **Customize**, then
@@ -96,7 +96,7 @@ comes as a ready-made Gemini skill: one file, nothing to unzip.
    your computer unzipped it for you, pick the folder instead.
 4. If it offers to add files, skip that. The kit's files are already inside.
    Review the skill and click **Create**.
-5. Start a new chat, type `/hire-jinks`, attach every old resume you have,
+5. Start a new chat, type `/job-search-field-guide`, attach every old resume you have,
    and say "Set me up" (any language works).
 6. Keep your `background.md` and `application_log.md`, and attach them at the
    start of each new chat.
@@ -165,7 +165,7 @@ Other things to say:
 ## 08. Troubleshooting
 
 - **It ignores the kit.** Check the skills are on, or the instructions are
-  pasted, and that you're in the project. In Gemini, type `/hire-jinks` first.
+  pasted, and that you're in the project. In Gemini, type `/job-search-field-guide` first.
 - **It keeps asking for my background.** `background.md` isn't attached or
   is still the blank template. Say "set me up."
 - **The output sounds like AI.** Say "audit this against the AI tells list."

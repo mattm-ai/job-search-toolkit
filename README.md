@@ -1,12 +1,12 @@
 ```
-FIELD MANUAL 26-02 ............................ HIRE JINKS
-ISSUED BY ..................................... SGT. HIRAM "HI" JINKS
+ISSUE 26-02 ................................... THE JOB SEARCH FIELD GUIDE
+ISSUED BY ..................................... SGT. HIRAM
 DISTRIBUTION .................................. FREE. NOT FOR RESALE.
 WORKS IN ...................................... CLAUDE, CHATGPT, GEMINI, ANY AI
 NO AI? ........................................ TEMPLATES WORK ON PAPER
 ```
 
-*Hire Jinks: a little mischief for a rigged hiring game.*
+*The Job Search Field Guide. You're in good company.*
 
 Easiest way in: the web page at https://mattm-ai.github.io/job-search-toolkit/
 
@@ -106,7 +106,7 @@ Full steps are in [SETUP.md](SETUP.md).
 | Claude (web, desktop, Cowork) | Upload the plugin ZIP, or the skill ZIPs, then say "Set me up." | 10 minutes |
 | Claude Code | Add this repo as a plugin marketplace, or copy `skills/` into `~/.claude/skills/`. | 2 minutes |
 | ChatGPT | Make a Project: paste `docs/downloads/chatgpt/instructions.md` into its instructions, add the other three files in `docs/downloads/chatgpt/`. | 10 minutes |
-| Gemini | Upload `docs/downloads/hire-jinks-gemini-skill.zip` as a skill: Customize, Skills, Create, Upload. | 5 minutes |
+| Gemini | Upload `docs/downloads/job-search-field-guide-gemini-skill.zip` as a skill: Customize, Skills, Create, Upload. | 5 minutes |
 | Any other AI, or a local model | Paste `any-ai/ALL-IN-ONE.md` at the start of a chat. | 2 minutes |
 | No AI | Fill in `templates/background.md` by hand and track in `application_tracker.csv`. A printable workbook is coming soon. | An evening |
 

@@ -101,7 +101,7 @@ cp dist/job-search-kit-plugin.zip dist/job-search-kit-any-ai.zip dist/job-search
 cp any-ai/ALL-IN-ONE.md docs/downloads/job-search-kit-all-in-one.md
 
 # 5. Gemini skill (one .zip, SKILL.md at its top level) and ChatGPT project files
-SLUG="hire-jinks"
+SLUG="job-search-field-guide"
 G="dist/gemini/$SLUG"
 mkdir -p "$G/references"
 { cat any-ai/skill-frontmatter.md; cat any-ai/INSTRUCTIONS.md; } > "$G/SKILL.md"

@@ -1,7 +1,7 @@
 ---
-name: hire-jinks
+name: job-search-field-guide
 description: >-
-  Hire Jinks, a free job search coach. Use for anything about a job search:
+  The Job Search Field Guide, a free job search coach. Use for anything about a job search:
   setting up a profile from old resumes, checking whether a job posting is real,
   honest fit checks, tailoring a resume, LinkedIn checks, finding warm intros,
   interview prep and spoken practice, tracking applications, offers and
