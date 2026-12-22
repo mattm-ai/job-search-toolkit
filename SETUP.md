@@ -23,10 +23,12 @@ The ready-made files are in `dist/` (or the latest Release on GitHub):
 1. **Turn on file creation:** Settings, Capabilities, then turn on code
    execution and file creation. Skills need it to make files.
 2. **Install the kit, one of two ways:**
-   - **Plugin (one step):** Customize, Plugins, then Add, Add marketplace.
+   - **Plugin (one step):** click Plugins in the sidebar (some screens still
+     say Customize, then Plugins), then Add, Add marketplace.
      Enter `mattm-ai/job-search-toolkit` and add the job-search-kit plugin.
      Or pick Add, Upload plugin and upload `job-search-kit-plugin.zip`.
-   - **Skills (one file each):** Customize, Skills, then upload each ZIP from
+   - **Skills (one file each):** click Plugins in the sidebar (some screens
+     still say Customize, then Skills), then Add, Upload skill. Upload each ZIP from
      `dist/skills/`. Don't unzip or rename them. Make sure each one is on.
      Install them all; they work together.
 3. **Make a "Job search" project,** start a chat in it and say "Set me up."
@@ -84,7 +86,7 @@ No Projects or file uploads on your plan? Use the one-file route in section 05.
 
 ## 04. Gemini
 
-Gems close on December 17, 2026, and Gemini skills replace them. The kit
+Gems closed on December 17, 2026, and Gemini skills replaced them. The kit
 comes as a ready-made Gemini skill: one file, nothing to unzip.
 
 1. On a computer, download `job-search-field-guide-gemini-skill.zip`. Uploading works
