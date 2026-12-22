@@ -65,8 +65,9 @@ Keep `background.md` and `application_log.md` in a folder such as
 
 ## 03. ChatGPT
 
-Custom GPTs stop running in December 2026, so the kit now lives in a ChatGPT
-Project. Setup is easiest on a computer. After that it works in the phone app.
+OpenAI retired custom GPTs on December 11, 2026 for most accounts (some
+business accounts keep them until February 28, 2027), so the kit now lives in
+a ChatGPT Project. Setup is easiest on a computer. After that it works in the phone app.
 
 1. Download the four ChatGPT files: `instructions.md`, `skills.md`,
    `references.md` and `templates.md`. Nothing to unzip.
